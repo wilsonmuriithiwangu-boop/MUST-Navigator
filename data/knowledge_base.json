@@ -1,0 +1,106 @@
+
+{
+  "university": "Meru University of Science and Technology",
+  "application": "MUST Navigator",
+  "starting_point": "University Library",
+
+  "buildings": [
+    {
+      "id": "ECA",
+      "name": "Engineering Complex A",
+      "aliases": [
+        "ECA",
+        "Engineering A",
+        "Engineering Complex A"
+      ]
+    },
+    {
+      "id": "ECB",
+      "name": "Engineering Complex B",
+      "aliases": [
+        "ECB",
+        "Engineering B",
+        "Engineering Complex B"
+      ]
+    },
+    {
+      "id": "THEATRE",
+      "name": "Theatre",
+      "aliases": [
+        "Theatre",
+        "Theatre Hall",
+        "Theatres"
+      ]
+    }
+  ],
+
+  "room_ranges": {
+    "ECA": {
+      "first_number": 1,
+      "last_number": 20
+    },
+    "ECB": {
+      "first_number": 1,
+      "last_number": 20
+    }
+  },
+
+  "floor_ranges": [
+    {
+      "floor": "Ground Floor",
+      "first_number": 1,
+      "last_number": 3
+    },
+    {
+      "floor": "First Floor",
+      "first_number": 4,
+      "last_number": 10
+    },
+    {
+      "floor": "Second Floor",
+      "first_number": 11,
+      "last_number": 17
+    },
+    {
+      "floor": "Third Floor",
+      "first_number": 18,
+      "last_number": 20
+    }
+  ],
+
+  "theatre_rooms": [
+    {
+      "code": "Theatre 1",
+      "building": "THEATRE",
+      "floor": "First Floor",
+      "side": "Left"
+    },
+    {
+      "code": "Theatre 2",
+      "building": "THEATRE",
+      "floor": "First Floor",
+      "side": "Right"
+    },
+    {
+      "code": "Theatre 3",
+      "building": "THEATRE",
+      "floor": "Third Floor",
+      "side": "Left"
+    },
+    {
+      "code": "Theatre 4",
+      "building": "THEATRE",
+      "floor": "Third Floor",
+      "side": "Right"
+    }
+  ],
+
+  "routes": {
+    "steps": [
+      "Start at the University Library.",
+      "Turn right and walk for approximately 30 seconds.",
+      "Turn left at the junction.",
+      "Follow the pavement towards the Engineering Complex for approximately 10 minutes."
+    ]
+  }
+}
